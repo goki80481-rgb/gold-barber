@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gold Barber</title>
+    <style>
+        body { background-color: #111111; color: white; font-family: Arial; }
+        h1, h2 { color: #D4AF37; text-align: center; }
+        h3 { color: #D4AF37; }
+        header { text-align: center; padding: 30px; }
+        main { text-align: center; padding: 40px 20px; }
+        button { background-color: #D4AF37; color: black; padding: 15px 30px; border: none; border-radius: 8px; font-size: 18px; cursor: pointer; }
+        .hizmet { border: 1px solid #D4AF37; padding: 20px; margin: 15px; border-radius: 12px; }
+        .hizmet strong { color: #D4AF37; font-size: 20px; }
+        section { text-align: center; padding: 20px; }
+        a { color: #D4AF37; }
+        nav { text-align: center; padding: 15px; }
+        nav a { color: #D4AF37; text-decoration: none; margin: 10px; font-weight: bold; }
+        .hizmetler { display: flex; flex-wrap: wrap; justify-content: center; }
+        .hizmet { flex: 1 1 200px; transition: 0.3s; }
+        .hizmet:hover { transform: translateY(-5px); background-color: #222; }
+        button { transition: 0.3s; }
+        button:hover { transform: scale(1.08); background-color: #FFD700; }
+        nav a { display: inline-block; padding-bottom: 5px; border-bottom: 2px solid transparent; transition: 0.3s; }
+        nav a:hover { border-bottom: 2px solid #D4AF37; transform: translateY(-3px); }
+        nav { position: sticky; top: 0; background-color: #111; z-index: 100; }
+        @media (max-width: 600px) {
+            nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+            .hizmet { flex: 1 1 100%; }
+            h1 { font-size: 28px; }
+        }
+        footer { text-align: center; background-color: #000; color: #fff; padding: 25px 15px; border-top: 2px solid #D4AF37; }
+        footer h3 { color: #D4AF37; }
+    </style>
+</head>
+<body>
+    <header id="anasayfa"><h1>GOLD BARBER</h1><p>Tarzını yeniden keşfet.</p></header>
+    <nav><a href="#anasayfa">Ana Sayfa</a><a href="#hizmetler">Hizmetler</a><a href="#adres">Adres</a></nav>
+    <main>
+        <h2>Profesyonel Berber Hizmetleri</h2>
+        <p>Saç ve sakal bakımında kaliteli hizmet.</p>
+        <section id="hizmetler">
+            <h2>Hizmetlerimiz</h2>
+            <div class="hizmetler">
+                <div class="hizmet"><h3>Saç Kesimi</h3><p>Profesyonel saç kesimi.</p><strong>300 TL</strong></div>
+                <div class="hizmet"><h3>Sakal Tıraşı</h3><p>Özenli sakal bakımı.</p><strong>200 TL</strong></div>
+                <div class="hizmet"><h3>Saç ve Sakal Bakımı</h3><p>Komple bakım hizmeti.</p><strong>450 TL</strong></div>
+            </div>
+        </section>
+        <a href="https://wa.me/905XXXXXXXXX" target="_blank"><button>WhatsApp'tan Randevu Al</button></a>
+        <section id="adres"><h2>Adresimiz</h2><p>Örnek Mahallesi, İzmir</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Izmir" target="_blank">Google Haritalar'da Yol Tarifi Al</a>
+        </section>
+    </main>
+    <footer><h3>GOLD BARBER</h3><p>Tarzını Yeniden Keşfet</p></footer>
+</body>
+</html>
