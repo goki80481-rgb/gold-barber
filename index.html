@@ -22,7 +22,7 @@ body {
 
 header {
     text-align: center;
-    padding: 65px 20px;
+    padding: 55px 20px;
     background: linear-gradient(135deg, #171717, #050505);
     border-bottom: 1px solid #b89538;
 }
@@ -65,8 +65,12 @@ nav a:hover {
 
 .hero {
     text-align: center;
-    padding: 90px 20px;
-    background: radial-gradient(circle, #29200e, #0b0b0b 70%);
+    padding: 120px 20px;
+    background:
+        linear-gradient(rgba(0,0,0,.68), rgba(0,0,0,.82)),
+        url("https://images.unsplash.com/photo-1792523227995-9ac04cf1d94d?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000");
+    background-size: cover;
+    background-position: center;
 }
 
 .hero h2 {
@@ -76,7 +80,7 @@ nav a:hover {
 }
 
 .hero p {
-    color: #bbb;
+    color: #eee;
     line-height: 1.8;
     margin-bottom: 30px;
 }
@@ -86,7 +90,7 @@ nav a:hover {
     background: linear-gradient(135deg, #f0d477, #b58a25);
     color: #111;
     padding: 16px 30px;
-    border-radius: 6px;
+    border-radius: 30px;
     text-decoration: none;
     font-weight: bold;
     transition: .3s;
@@ -119,18 +123,24 @@ section {
 
 .hizmet {
     background: #151515;
-    border: 1px solid #66521e;
-    border-radius: 12px;
+    border: 1px solid rgba(212,175,55,.35);
+    border-radius: 15px;
     padding: 30px 22px;
     flex: 1 1 240px;
     max-width: 320px;
-    transition: .3s;
+    transition: .3s ease;
 }
 
 .hizmet:hover {
     transform: translateY(-7px);
-    border-color: #e3bd54;
+    border-color: #d4af37;
+    box-shadow: 0 10px 30px rgba(212,175,55,.15);
     background: #1c1a14;
+}
+
+.ikon {
+    font-size: 35px;
+    margin-bottom: 15px;
 }
 
 .hizmet h3 {
@@ -151,6 +161,11 @@ section {
 
 #randevu {
     background: #121212;
+}
+
+#randevu p {
+    color: #aaa;
+    margin-bottom: 25px;
 }
 
 #adres p {
@@ -179,9 +194,32 @@ footer p {
     color: #888;
 }
 
+.yukari {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background: #d4af37;
+    color: #111;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(212,175,55,.3);
+    z-index: 1000;
+}
+
 @media (max-width: 600px) {
     header h1 {
         font-size: 30px;
+    }
+
+    .hero {
+        padding: 85px 18px;
     }
 
     .hero h2 {
@@ -195,71 +233,16 @@ footer p {
     .section-title {
         font-size: 25px;
     }
-    .ikon {
-    font-size: 35px;
-    margin-bottom: 15px;
-    filter: grayscale(1);
-    opacity: 0.9;
-}
 
-.hizmet:hover .ikon {
-    transform: scale(1.15);
-    transition: 0.3s;
-}
-    .hizmet {
-    border: 1px solid rgba(212, 175, 55, 0.35);
-    border-radius: 15px;
-    transition: 0.3s ease;
-}
-
-.hizmet:hover {
-    border-color: #D4AF37;
-    transform: translateY(-7px);
-    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.15);
-}
-    .randevu a {
-    display: inline-block;
-    background: linear-gradient(135deg, #D4AF37, #A67C00);
-    color: #111;
-    padding: 15px 30px;
-    border-radius: 30px;
-    font-weight: bold;
-    text-decoration: none;
-    transition: 0.3s ease;
-}
-
-.randevu a:hover {
-    transform: scale(1.06);
-    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.3);
-}
-    @media (max-width: 600px) {
     .hizmetler {
-        grid-template-columns: 1fr;
+        flex-direction: column;
+        align-items: center;
     }
 
     .hizmet {
         width: 100%;
-        box-sizing: border-box;
+        max-width: 100%;
     }
-}
-    .yukari {
-    position: fixed;
-    bottom: 25px;
-    right: 25px;
-    width: 45px;
-    height: 45px;
-    background: #D4AF37;
-    color: #111;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 25px;
-    font-weight: bold;
-    text-decoration: none;
-    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
-    z-index: 1000;
-}
 }
 </style>
 </head>
@@ -286,43 +269,34 @@ footer p {
         Profesyonel saç kesimi ve sakal bakımı.<br>
         Kendine yakışan tarzı keşfet.
     </p>
-    <a href="#hizmetler" class="button">Hizmetlerimizi Keşfet</a>
+    <a href="#hizmetler" class="button">
+        Hizmetlerimizi Keşfet
+    </a>
 </div>
 
 <section id="hizmetler">
     <h2 class="section-title">HİZMETLERİMİZ</h2>
-<div class="hizmetler">
 
-    <div class="hizmet">
-        <div class="ikon">✂️</div>
-        <h3>Saç Kesimi</h3>
-        <p>Profesyonel ve özenli saç kesimi.</p>
-        <strong>300 TL</strong>
-    </div>
-
-    <div class="hizmet">
-        <div class="ikon">🪒</div>
-        <h3>Sakal Tıraşı</h3>
-        <p>Özenli sakal kesimi ve şekillendirme.</p>
-        <strong>200 TL</strong>
-    </div>
-
-    <div class="hizmet">
-        <div class="ikon">👑</div>
-        <h3>Saç ve Sakal Bakımı</h3>
-        <p>Saç ve sakal için kapsamlı bakım.</p>
-        <strong>450 TL</strong>
-    </div>
-
-</div>
-
-</div>
-    
-
+    <div class="hizmetler">
 
         <div class="hizmet">
+            <div class="ikon">✂️</div>
+            <h3>Saç Kesimi</h3>
+            <p>Profesyonel ve özenli saç kesimi.</p>
+            <strong>300 TL</strong>
+        </div>
+
+        <div class="hizmet">
+            <div class="ikon">🪒</div>
+            <h3>Sakal Tıraşı</h3>
+            <p>Özenli sakal kesimi ve şekillendirme.</p>
+            <strong>200 TL</strong>
+        </div>
+
+        <div class="hizmet">
+            <div class="ikon">👑</div>
             <h3>Saç ve Sakal Bakımı</h3>
-            <p>Komple bakım ve tarz yenileme.</p>
+            <p>Saç ve sakal için kapsamlı bakım.</p>
             <strong>450 TL</strong>
         </div>
 
@@ -331,9 +305,7 @@ footer p {
 
 <section id="randevu">
     <h2 class="section-title">RANDEVUNU OLUŞTUR</h2>
-    <p style="color:#aaa; margin-bottom:25px;">
-        Randevu için bizimle iletişime geç.
-    </p>
+    <p>Randevu için bizimle iletişime geç.</p>
 
     <a class="button"
        href="https://wa.me/905XXXXXXXXX"
@@ -360,7 +332,8 @@ footer p {
     <p>Tarzını Yeniden Keşfet.</p>
     <p style="margin-top:15px;">© 2026 Gold Barber</p>
 </footer>
+
 <a href="#" class="yukari">↑</a>
+
 </body>
 </html>
-
