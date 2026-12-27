@@ -195,6 +195,17 @@ footer p {
     .section-title {
         font-size: 25px;
     }
+    .ikon {
+    font-size: 35px;
+    margin-bottom: 15px;
+    filter: grayscale(1);
+    opacity: 0.9;
+}
+
+.hizmet:hover .ikon {
+    transform: scale(1.15);
+    transition: 0.3s;
+}
 }
 </style>
 </head>
@@ -226,20 +237,34 @@ footer p {
 
 <section id="hizmetler">
     <h2 class="section-title">HİZMETLERİMİZ</h2>
+<div class="hizmetler">
 
-    <div class="hizmetler">
+    <div class="hizmet">
+        <div class="ikon">✂️</div>
+        <h3>Saç Kesimi</h3>
+        <p>Profesyonel ve özenli saç kesimi.</p>
+        <strong>300 TL</strong>
+    </div>
 
-        <div class="hizmet">
-            <h3>Saç Kesimi</h3>
-            <p>Profesyonel ve özenli saç kesimi.</p>
-            <strong>300 TL</strong>
-        </div>
+    <div class="hizmet">
+        <div class="ikon">🪒</div>
+        <h3>Sakal Tıraşı</h3>
+        <p>Özenli sakal kesimi ve şekillendirme.</p>
+        <strong>200 TL</strong>
+    </div>
 
-        <div class="hizmet">
-            <h3>Sakal Tıraşı</h3>
-            <p>Özenli sakal kesimi ve şekillendirme.</p>
-            <strong>200 TL</strong>
-        </div>
+    <div class="hizmet">
+        <div class="ikon">👑</div>
+        <h3>Saç ve Sakal Bakımı</h3>
+        <p>Saç ve sakal için kapsamlı bakım.</p>
+        <strong>450 TL</strong>
+    </div>
+
+</div>
+
+</div>
+    
+
 
         <div class="hizmet">
             <h3>Saç ve Sakal Bakımı</h3>
